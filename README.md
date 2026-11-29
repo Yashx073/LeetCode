@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1551-minimum-operations-to-make-array-equal](https://github.com/Yashx073/LeetCode/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Yashx073/LeetCode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1635-number-of-good-pairs](https://github.com/Yashx073/LeetCode/tree/master/1635-number-of-good-pairs) |
+| [1641-count-sorted-vowel-strings](https://github.com/Yashx073/LeetCode/tree/master/1641-count-sorted-vowel-strings) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Yashx073/LeetCode/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [2037-count-square-sum-triples](https://github.com/Yashx073/LeetCode/tree/master/2037-count-square-sum-triples) |
 | [2039-sum-game](https://github.com/Yashx073/LeetCode/tree/master/2039-sum-game) |
@@ -423,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1013-fibonacci-number](https://github.com/Yashx073/LeetCode/tree/master/1013-fibonacci-number) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Yashx073/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Yashx073/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1641-count-sorted-vowel-strings](https://github.com/Yashx073/LeetCode/tree/master/1641-count-sorted-vowel-strings) |
 ## Memoization
 |  |
 | ------- |
@@ -677,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [1641-count-sorted-vowel-strings](https://github.com/Yashx073/LeetCode/tree/master/1641-count-sorted-vowel-strings) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/Yashx073/LeetCode/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
 ## Game Theory
 |  |

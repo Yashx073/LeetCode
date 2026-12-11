@@ -576,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Yashx073/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/Yashx073/LeetCode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Yashx073/LeetCode/tree/master/0371-sum-of-two-integers) |
+| [0461-hamming-distance](https://github.com/Yashx073/LeetCode/tree/master/0461-hamming-distance) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/Yashx073/LeetCode/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/Yashx073/LeetCode/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Yashx073/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |

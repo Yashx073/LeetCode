@@ -780,6 +780,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0596-classes-with-at-least-5-students](https://github.com/Yashx073/LeetCode/tree/master/0596-classes-with-at-least-5-students) |
 | [0608-tree-node](https://github.com/Yashx073/LeetCode/tree/master/0608-tree-node) |
 | [0619-biggest-single-number](https://github.com/Yashx073/LeetCode/tree/master/0619-biggest-single-number) |
+| [0626-exchange-seats](https://github.com/Yashx073/LeetCode/tree/master/0626-exchange-seats) |
 | [0627-swap-sex-of-employees](https://github.com/Yashx073/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1193-monthly-transactions-i](https://github.com/Yashx073/LeetCode/tree/master/1193-monthly-transactions-i) |
 | [1251-average-selling-price](https://github.com/Yashx073/LeetCode/tree/master/1251-average-selling-price) |
